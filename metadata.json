@@ -1,0 +1,8 @@
+{
+  "name": "Analogue — Adaptive Persistence Tracker",
+  "description": "An organizational intelligence cockpit that transforms everyday Discord conversations into a living model of commitments, workflows, governance, and adaptive persistence diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
